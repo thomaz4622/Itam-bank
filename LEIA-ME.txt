@@ -1,0 +1,4 @@
+ITAIM BANK - projeto completo (uma pasta so)
+1) Envie TUDO desta pasta para um repositorio novo no GitHub (branch main), incluindo a pasta oculta .github
+2) Aba Actions > Build APK > Run workflow
+3) Em ~5-8 min baixe o artefato ITAIM-BANK-apk e instale o app-debug.apk
